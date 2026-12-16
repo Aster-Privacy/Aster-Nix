@@ -22,13 +22,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "aster-mail";
-  version = "1.5.0";
+  version = "1.5.1";
 
   src = fetchFromGitHub {
     owner = "Aster-Privacy";
     repo = "Aster-Mail";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-mGJJuuCaAuykE2pAVn7KKCKMKmo0iyeTHuJ3zuaS5j4=";
+    hash = "sha256-bi1Qyhc5euv/t9KmCfLfU9TULZxhU5a9QqGpyLezRB4=";
   };
 
   postPatch = ''
@@ -42,13 +42,13 @@ stdenv.mkDerivation (finalAttrs: {
   cargoDeps = rustPlatform.fetchCargoVendor {
     inherit (finalAttrs) pname version src;
     sourceRoot = "${finalAttrs.src.name}/${finalAttrs.cargoRoot}";
-    hash = "sha256-XDqMNgmzARcUmtJf1ptIhZTK0t14A73xtkgVeJHVBis=";
+    hash = "sha256-qHt+WNuOhii/AKO/2FLNQpiyFBk93RDY330OGezNakU=";
   };
 
   npmDeps = fetchNpmDeps {
     name = "${finalAttrs.pname}-${finalAttrs.version}-npm-deps";
     inherit (finalAttrs) src;
-    hash = "sha256-XiKwmfHYJGZTqDfxONeqT8NIL3n4CFl3dRFvedKW+FU=";
+    hash = "sha256-Qbzu+l6xcu64QT1qaIxliF6xgNtqTjyqKoOm3PBByDo=";
   };
   npmFlags = [ "--ignore-scripts" ];
 
