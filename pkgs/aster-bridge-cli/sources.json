@@ -1,13 +1,13 @@
 {
-  "version": "1.0.21",
+  "version": "1.0.22",
   "assets": {
     "x86_64-linux": {
       "target": "x86_64-unknown-linux-gnu",
-      "hash": "sha256-NuwhrId/JPzAtGBFRv0QzHnvFjw9nKYoAKmlHN/c7Xw="
+      "hash": "sha256-5x7Be/9XNK+N91aZChtmQ7JVoeKt2QZ1XLCkMwkYwsU="
     },
     "aarch64-linux": {
       "target": "aarch64-unknown-linux-gnu",
-      "hash": "sha256-4bTFtyk5RBBKxYxQNrf+yObI2CsoUYH2fXOoJgWnsMo="
+      "hash": "sha256-ZJ2PIonDVZofbzpHVcnh46ajIyZGGya21V7OiuaKQuw="
     }
   }
 }
