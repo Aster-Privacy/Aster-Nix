@@ -1,13 +1,13 @@
 {
-  "version": "1.0.22",
+  "version": "1.0.23",
   "assets": {
     "x86_64-linux": {
       "arch": "amd64",
-      "hash": "sha256-tM63QZ2QxPy9H44S+p0jCDrXnGZHJPDvxX0gVMMVIdc="
+      "hash": "sha256-/2TiSV9+FxnMDh+qAfit+sKGWTS7TE1YckRV5gOOCqM="
     },
     "aarch64-linux": {
       "arch": "arm64",
-      "hash": "sha256-8pYUSjWPsQSTTthbDcRtwuN+Y+BBXNQYBMfQsAPPVQk="
+      "hash": "sha256-i1DcPyNA/RuFU4t7fmxkI/hOeSJUe236i4euQ8qVtXg="
     }
   }
 }
