@@ -22,13 +22,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "aster-mail";
-  version = "1.5.3";
+  version = "1.5.9";
 
   src = fetchFromGitHub {
     owner = "Aster-Privacy";
     repo = "Aster-Mail";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-RxlXnH5GEg6VfEKeJOequi5Ysc4m3EfqKWRBC2EDhNQ=";
+    hash = "sha256-+8Spgop2H6xfWwGnaWfHSLcHsHTN3l7wdhUqMjJh5eU=";
   };
 
   postPatch = ''
@@ -42,15 +42,16 @@ stdenv.mkDerivation (finalAttrs: {
   cargoDeps = rustPlatform.fetchCargoVendor {
     inherit (finalAttrs) pname version src;
     sourceRoot = "${finalAttrs.src.name}/${finalAttrs.cargoRoot}";
-    hash = "sha256-p0wrViohPlK9EJLbC+z+E3U19bFQjNKdYRojuBmv2uE=";
+    hash = "sha256-B2xigHrehUdTirwOiJ3H8cGGMe2wlWjNGIAernD/ZPU=";
   };
 
   npmDeps = fetchNpmDeps {
     name = "${finalAttrs.pname}-${finalAttrs.version}-npm-deps";
     inherit (finalAttrs) src;
-    hash = "sha256-8lkaaNEU+vla+RHJn+dRWYIeCFHzZtCODuSdS7uVyME=";
+    hash = "sha256-/S5656fumTS7WRVcwvL9zqCsp7kpgJVJAXP0gp5eoxw=";
   };
   npmFlags = [ "--ignore-scripts" ];
+  makeCacheWritable = true;
 
   preBuild = ''
     patchShebangs node_modules/.bin/patch-package

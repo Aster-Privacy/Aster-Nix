@@ -75,7 +75,7 @@ stdenv.mkDerivation (finalAttrs: {
   npmDeps = fetchNpmDeps {
     name = "${finalAttrs.pname}-${finalAttrs.version}-npm-deps";
     inherit (finalAttrs) src;
-    hash = "sha256-KFhNTtdPVmSLdS7xHaLDjTsTCHEXeD19MNdtMc44IUA=";
+    hash = "sha256-RB++V1oHPxhqF+AFf2Ao+x9RKdPXUoF428mwECOXsSI=";
   };
   npmFlags = [ "--ignore-scripts" ];
 
