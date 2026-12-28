@@ -51,6 +51,7 @@ stdenv.mkDerivation (finalAttrs: {
     hash = "sha256-/S5656fumTS7WRVcwvL9zqCsp7kpgJVJAXP0gp5eoxw=";
   };
   npmFlags = [ "--ignore-scripts" ];
+  makeCacheWritable = true;
 
   preBuild = ''
     patchShebangs node_modules/.bin/patch-package
