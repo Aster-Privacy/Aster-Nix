@@ -11,21 +11,21 @@
 }:
 
 let
-  version = "1.0.25";
+  version = "1.0.26";
 
   bridge-src = fetchFromGitHub {
     owner = "Aster-Privacy";
     repo = "Aster-Bridge";
     tag = "v${version}";
-    hash = "sha256-vwyS8po9F92F/MTQAi8DQ3wa9GBFn7IwyraQyXEIquU=";
+    hash = "sha256-a1ofPCmNgf1SlC86D6xTioAENkNJUb9kIcfBUmgok5I=";
   };
 
   mail-src = fetchFromGitHub {
     owner = "Aster-Privacy";
     repo = "Aster-Mail";
-    rev = "091928c50b36c22fb7f40a1250e39a1c3c9b752e";
+    rev = "36edf60f9e92562e89e3e60cdb99fc74e38f71d9";
     sparseCheckout = [ "aster-crypto" ];
-    hash = "sha256-2fuoVXdIqC8slj5drHF2P8oGNoP5mkayBYtJTMP2ejk=";
+    hash = "sha256-K1bIqJjK2igtthyf7a3bVKVxJyNgnPorFWwiAQ4qlrk=";
   };
 in
 rustPlatform.buildRustPackage {
@@ -40,7 +40,7 @@ rustPlatform.buildRustPackage {
     chmod -R u+w Aster-Mail
   '';
 
-  cargoHash = "sha256-GeEwQCfT0r1a8KRKFyVms2GA0qQnbYb+Ykpqd3bgBPc=";
+  cargoHash = "sha256-c5WQyNh/aCPKULl184rYL5mM4ZM9vXwpZe7iizPx+s8=";
 
   cargoBuildFlags = [
     "--package"
